@@ -1,0 +1,8 @@
+#include <stdio.h>
+int main()
+{
+    int birdsCount, animalsCount;
+    scanf("%d %d", &birdsCount, &animalsCount);
+    printf("%d", (birdsCount * 2) + (animalsCount * 4));
+    return 0;
+}
