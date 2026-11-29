@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int N,curr, index, min=999999;
+    scanf("%d",&N);
+    for( index=0; index<N; index++)
+    {
+        scanf("%d",&curr);
+        if(curr<min)
+        {
+            min=curr;
+        }
+    }
+    printf("%d",min);
+}
