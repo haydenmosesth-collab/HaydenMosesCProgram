@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+struct car {
+    int topspeed;
+};
+
+int main() {
+    struct car innova;
+    struct car *strpointer = &innova;
+    strpointer->topspeed = 180;
+    printf("%d", innova.topspeed);
+    return 0;
+}
