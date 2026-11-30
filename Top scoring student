@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+struct student {
+    char name[101];
+    int mark;
+};
+
+int main() {
+    struct student s1, s2;
+    scanf("%s %d %s %d", s1.name, &s1.mark, s2.name, &s2.mark);
+    printf("%s", (s1.mark > s2.mark) ? s1.name : s2.name);
+    return 0;
+}
