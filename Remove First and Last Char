@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main() {
+    char s[1005];
+    if (scanf("%1004s", s) == 1) {
+        int len = strlen(s);
+        for (int i = 1; i < len - 1; i++) {
+            putchar(s[i]);
+        }
+        putchar('\n');
+    }
+    return 0;
+}
