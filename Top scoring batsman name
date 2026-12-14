@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main(void) {
+    int n;
+    if (scanf("%d", &n) != 1 || n <= 0) {
+        return 0;
+    }
+
+    char top_name[105] = "";
+    int top_runs = -1;
+
+    for (int i = 0; i < n; i++) {
+        char name[105];
+        int runs;
+
+        if (scanf(" %104[^,],%d", name, &runs) == 2) {
+            if (runs > top_runs) {
+                top_runs = runs;
+                strcpy(top_name, name);
+            }
+        }
+    }
+
+    printf("%s\n", top_name);
+    return 0;
+}
