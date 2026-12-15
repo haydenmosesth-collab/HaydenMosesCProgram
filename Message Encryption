@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char m[205];
+    int c;
+    scanf("%s %d", m, &c);
+    int r = strlen(m) / c;
+
+    for (int col = 0; col < c; col++)
+    {
+        for (int row = 0; row < r; row++)
+        {
+            int k = (row % 2 == 0) ? col : c - 1 - col;
+            putchar(m[row * c + k]);
+        }
+    }
+    return 0;
+}
